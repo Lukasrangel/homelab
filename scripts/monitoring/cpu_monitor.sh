@@ -14,17 +14,9 @@ CPU_TEMP_FINE=46
 
 #####
 #       Telegran notifications
-#####
-API_TOKEN="<your_bot_token"
-CHAT_ID="<your_chat_id>"
+####
 
-send_notification() {
-    local msg="$1"
-    curl -s -X POST "https://api.telegram.org/bot$API_TOKEN/sendMessage" \
-        -d "chat_id=$CHAT_ID" \
-        --data-urlencode "text=$msg"
-}
-
+telegram_alert_sh="/home/user/monitoring/telegram_alert.sh"
 
 
 if [ "$CPU_TEMP" -gt "$CPU_TEMP_LIMIT" ]; then
