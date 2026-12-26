@@ -14,6 +14,11 @@
 ##
 ##############################################################
 
+# PATHS para rodar no cron
+PATH=/usr/sbin:/usr/bin:/sbin
+export PATH
+
+
 
 # network interfaces
 ethernet=enx00e04c534458
